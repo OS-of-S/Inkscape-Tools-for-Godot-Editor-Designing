@@ -1,0 +1,103 @@
+GIMP Palette
+Name: Godot palette - light theme
+Columns: 0
+# 
+# Palette for designing Godot editor icons <https://docs.godotengine.org/en/stable/engine_details/editor/creating_icons.html>
+# and other editor elements for those, who got used to a light, non-default theme.
+#
+# Don't forget to convert colors to dark theme palette with 'Godot Color Conversion Between Editor Themes' extension
+# before saving. That's necessary, because dark is the main Godot palette relative to which color mapping occurs!
+#
+# Corresponds to <https://github.com/godotengine/godot/blob/master/editor/themes/editor_color_map.cpp>.
+# Relevant for Godot 4.5.
+# 
+# This palette repository: <https://github.com/OS-of-S/Inkscape-Tools-for-Godot-Editor-Designing>.
+# 
+ 71 140 191	Godot Blue
+ 65  64  66	Godot Gray
+ 65  65  65	Pure white
+254 254 254	Forced light color (i.e. immutable)
+191 191 191	Pure black
+  1   1   1	Forced dark color (i.e. immutable)
+255   0   0	Pure red (Immutable, listed for explicitness)
+  0 255   0	Pure green (Immutable, listed for explicitness)
+  0   0 255	Pure blue (Immutable, listed for explicitness)
+ 90  90  90	Common icon color (GUI Colors)
+128 128 128	GUI disabled color (GUI Colors)
+ 54  54  54	GUI disabled light color (GUI Colors)
+105 156 232	GUI highlight color (GUI Colors)
+ 96  96  96	Scrollbar grabber highlight color (GUI Colors)
+  0 121 240	Selection (blue) (GUI Colors)
+ 43 116 187	Selection (darker blue) (GUI Colors)
+ 97  95  58	Gizmo (yellow) (GUI Colors)
+168  93 233	Animation (GUI Colors)
+ 61 100 221	2D Node (GUI Colors)
+109 131 200	2D Node Abstract (GUI Colors)
+205  56  56	3D Node (GUI Colors)
+190 106 106	3D Node Abstract (GUI Colors)
+ 69 137 230	2D Non-Node (GUI Colors)
+112 151 205	2D Non-Node Abstract (GUI Colors)
+230  92 127	3D Non-Node (GUI Colors)
+205 139 156	3D Non-Node Abstract (GUI Colors)
+ 47 161  57	GUI Control (GUI Colors)
+100 166 106	GUI Control Abstract (GUI Colors)
+132  75  14	Editor-only (GUI Colors)
+255  41  41	Red (Rainbow)
+255 227  55	Yellow (Rainbow)
+116 255  52	Green (Rainbow)
+ 44 255 152	Aqua (Rainbow)
+ 34 204 255	Blue (Rainbow)
+112  42 255	Purple (Rainbow)
+255  39 129	Pink (Rainbow)
+214 207  75	Yellow (Audio gradients)
+ 22 120 224	Frozen gradient top (Audio gradients)
+ 65 172 197	Frozen gradient middle (Audio gradients)
+ 73 204 186	Frozen gradient bottom (Audio gradients)
+201  22  22	Color track red (Audio gradients)
+213 140  11	Color track orange (Audio gradients)
+183 209  10	Color track yellow (Audio gradients)
+ 33 131   9	Color track green (Audio gradients)
+254 169   0	Mesh resource (orange) (Other objects)
+104 182 255	Shape resource (blue) (Other objects)
+ 73 152 227	Shape resource (light blue) (Other objects)
+ 41 163 204	Input event highlight (light blue) (Other objects)
+ 90  90  90	Property track (same as common icon color) (Animation editor tracks)
+189  94  44	3D Position track (Animation editor tracks)
+189  22  95	3D Rotation track (Animation editor tracks)
+189 157  31	3D Scale track (Animation editor tracks)
+ 22 168  39	Call Method track (Animation editor tracks)
+ 35 107 230	Bezier Curve track (Animation editor tracks)
+159 151  34	Audio Playback track (Animation editor tracks)
+152  83 206	Animation Playback track (Animation editor tracks)
+ 10 156 136	Blend Shape track (Animation editor tracks)
+ 71  71  71	Highlighted part (Control layouts)
+214 214 214	Background part (Control layouts)
+110 110 110	Border part (Control layouts)
+170 141  36	New Single Tile (TileSet editor icons)
+  3  80 189	New Autotile (TileSet editor icons)
+130 143 155	New Atlas (TileSet editor icons)
+ 37 227 160	Variant (Variant types)
+109 142 235	bool (Variant types)
+ 79 178 233	int/uint (Variant types)
+ 39 204 240	float (Variant types)
+ 70 144 231	String (Variant types)
+238 121 145	AABB (Variant types)
+ 90  90  90	Array (Variant types)
+178 187  25	Basis (Variant types)
+ 87 233 159	Dictionary (Variant types)
+105 147 236	NodePath (Variant types)
+ 18 213 195	Object (Variant types)
+247 112 112	Plane (Variant types)
+ 70 185  70	Projection (Variant types)
+236 105 163	Quaternion (Variant types)
+238 117 142	Rect2 (Variant types)
+ 44 229 115	RID (Variant types)
+150 206  26	Transform2D (Variant types)
+244 144  71	Transform3D (Variant types)
+173 118 238	Vector2 (Variant types)
+220 106 237	Vector3 (Variant types)
+237 106 189	Vector4 (Variant types)
+103 192  70	Vector funcs (Visual shaders)
+217  82  86	Vector transforms (Visual shaders)
+217 182  79	Textures and cubemaps (Visual shaders)
+192  80 221	Functions and expressions (Visual shaders)

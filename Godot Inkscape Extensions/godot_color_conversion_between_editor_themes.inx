@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+    <name>Godot Color Conversion Between Editor Themes</name>
+    <id>godot_color_conversion_between_editor_themes</id>
+	<param name="mapping_scheme" type="optiongroup" appearance="combo" gui-text="Mapping scheme">
+        <option value="dark_to_light">from dark theme to light theme</option>
+        <option value="light_to_dark">from light theme to dark theme</option>
+    </param>
+    <effect>
+        <object-type>all</object-type>
+        <effects-menu>
+            <submenu name="Color"/>
+        </effects-menu>
+    </effect>
+    <script>
+        <command location="inx" interpreter="python">godot_color_conversion_between_editor_themes.py</command>
+    </script>
+</inkscape-extension>
